@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/* Palette neutra + singolo colore accento configurabile a runtime (vedi lib/theme.js).
+   Definire i colori dentro @theme fa sì che Tailwind generi utility come bg-accent/text-accent
+   che puntano alla custom property, quindi cambiarla via JS aggiorna tutta la UI. */
+@theme {
+  --color-accent: #171717;
+  --color-accent-fg: #ffffff;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  scrollbar-width: thin;
+}
